@@ -24,7 +24,7 @@ for idrange in rangelist:
             for factor2 in lenfactor:
                 match = re.search(rf"(.{{{factor2}}})\1{{{factor-(1 if factor != 1 else 0)}}}", str(i)) 
                 if match:# and (int(match.group()) >= idrange[0] and int(match.group()) <= idrange[1]):
-                    rangematch.append(i)) #add the match to a group
+                    rangematch.append(i) #add the match to a group
     # print(idrange)            
 print("------")
 print(rangematch)
